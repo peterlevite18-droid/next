@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>next website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navbar Section -->
+
+    <nav class="navbar">
+        <div class="navbar_container">
+            <a href="/" id="navbar_logo">
+                <i class="fas fa-gem"></i>  NEXT
+            </a>
+
+            <div class="navbar_toggle" id="mobile_menu" role="button" tabindex="0" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbar_menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul id="navbar_menu" class="navbar_menu">
+                <li class="navbar_item">
+                    <a href="/" class="navbar_links">Home</a>
+                </li>
+                <li class="navbar_item">
+                    <a href="tech.html" class="navbar_links">Tech</a>
+                </li>
+                <li class="navbar_item">
+                    <a href="/" class="navbar_links">Products</a>
+                </li>
+                <li class="navbar_btn">
+                    <button id="login-btn" class="button">Log In</button>
+                </li>
+                <li class="navbar_btn">
+                    <button id="signup-btn" class="button">Sign Up</button>
+                </li>
+                <li class="navbar_item" id="user-area" style="display:none; align-items:center; gap:8px;">
+                    <span id="user-greeting" style="color:#fff"></span>
+                    <button id="logout-btn" class="button">Logout</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!--hero section-->
+    <div id="main" class="main">
+        <div class="main_container">
+            <div class="main_content">
+                <h1>NEXT GENERATION</h1>
+                <h2>TECHNOLOGY</h2>
+                <p>See what makes us different. <i class="fas fa-info-circle p-icon" aria-hidden="true"></i></p>
+                <a class="main_btn" href="/">GET STARTED</a>
+            </div>
+            <div class="main_img_container">
+                <!-- image removed -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- services section  -->
+     <div class="services">
+        <h1>see what the hype is about</h1>
+        <div class="services_container">
+            <div class="services_card">
+                <h2>Experience Bliss</h2>
+                <p>AI Powered Technology</p>
+                <button>Get Started</button>
+            </div>
+                        <div class="services_card">
+                <h2>Are You Ready ?</h2>
+                <p>Take The leap</p>
+                <button>Get Started</button>
+            </div>
+        </div>
+    </div>
+
+     <!-- footer section -->
+
+    <!-- Password Generator Section -->
+    <section class="password-generator" aria-labelledby="pw-heading">
+        <h2 id="pw-heading">Password Generator</h2>
+        <div class="pg-container">
+            <div class="pg-controls">
+                <label>Length: <input type="number" id="pw-length" min="4" max="128" value="16"></label>
+                <label><input type="checkbox" id="pw-lower" checked> Lowercase</label>
+                <label><input type="checkbox" id="pw-upper" checked> Uppercase</label>
+                <label><input type="checkbox" id="pw-numbers" checked> Numbers</label>
+                <label><input type="checkbox" id="pw-symbols" checked> Symbols</label>
+                <button id="generate-pw" class="button">Generate</button>
+            </div>
+            <div class="pg-output">
+                <input id="pw-output" readonly aria-label="Generated password">
+                <button id="copy-pw" title="Copy password"><i class="fa-regular fa-copy"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auth Modals -->
+    <div id="modal-backdrop" class="modal-backdrop" aria-hidden="true"></div>
+
+    <dialog id="signup-modal" class="auth-modal" aria-labelledby="signup-title">
+        <form method="dialog" id="signup-form">
+            <h3 id="signup-title">Sign up</h3>
+            <p class="muted">Sign up to see photos and videos from your friends.</p>
+            <label>Full name<input id="signup-fullname" required placeholder="Jane Doe"></label>
+            <label>Username<input id="signup-username" required placeholder="username"></label>
+            <label>Email<input id="signup-email" type="email" required placeholder="you@example.com"></label>
+            <label>Password<input id="signup-password" type="password" required placeholder="Create a password"></label>
+            <label>Date of birth<input id="signup-dob" type="date" required></label>
+            <div class="modal-actions">
+                <button id="signup-submit" class="button" type="button">Sign Up</button>
+                <button id="signup-cancel" class="button" type="button">Cancel</button>
+            </div>
+            <p class="terms muted">By signing up you agree to our Terms.</p>
+        </form>
+    </dialog>
+
+    <dialog id="login-modal" class="auth-modal" aria-labelledby="login-title">
+        <form method="dialog">
+            <h3 id="login-title">Log in</h3>
+            <label>Username<input id="login-username" required></label>
+            <label>Password<input id="login-password" type="password" required></label>
+            <div class="modal-actions">
+                <button id="login-submit" class="button" type="button">Log In</button>
+                <button id="login-cancel" class="button" type="button">Cancel</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- onboarding overlay removed: site no longer gated -->
+
+    <div class="footer_container">
+        <div class="footer_links">
+            <div class="footer_link--wrapper">
+                <div class="footer_link--items">
+                    <h2>About Us</h2>
+                    <a href="/">How It Works</a>
+                    <a href="/">Testimonials</a>
+                    <a href="/">Careers</a>
+                    <a href="/">Investments</a>
+                    <a href="/">Terms Of Service</a>
+                </div>
+            </div>
+            <div class="footer_link--wrapper">
+                <div class="footer_link--items">
+                    <h2>Contact Us</h2>
+                    <a href="/">Contact</a>
+                    <a href="/">Support</a>
+                    <a href="/">Destinations</a>
+                    <a href="/">Sponsorship</a>
+                </div>
+            </div>
+            <div class="footer_link--wrapper">
+                <div class="footer_link--items">
+                    <h2>Videos</h2>
+                    <a href="/">Influencers</a>
+                    <a href="/">Ambassadors</a>
+                    <a href="/">Submit Videos</a>
+                    <a href="/">Agency</a>
+                </div>
+            </div>
+        </div>
+        <div class="social_media">
+                <div class="social_media--wrap">
+                <div class="footer_logo">
+                    <a href="/" id="footer_logo"><i class="fas fa-gem"></i>NEXT</a>
+                </div>
+                <p class="website_rights">© NEXT 2026. ALL RIGHTS RESERVED</p>
+                <div class="social_icons">
+                    <a href="https://facebook.com" class="social_icons--link" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" class="social_icons--link" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" class="social_icons--link" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://linkedin.com" class="social_icons--link" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com" class="social_icons--link" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="auth.js"></script>
+    <script src="password-generator.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
